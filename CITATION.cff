@@ -6,6 +6,7 @@ authors:
     given-names: Shahzeb
     affiliation: "National University of Sciences and Technology (NUST), Pakistan"
 type: article
-date-released: 2026-11-27
-doi: 10.5281/zenodo.24578746
+version: "2.0"
+date-released: 2026-12-14
+doi: 10.5281/zenodo.25206118
 url: "https://mrshahzebkhoso.github.io/weight-space-programming-review/"

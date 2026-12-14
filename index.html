@@ -5,19 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <title>Weight-Space Programming: A Scoping Review | Shahzeb Khoso</title>
-  <meta name="description" content="An early-stage scoping review of Weight-Space Programming, covering neural network synthesis, editing, auditing, capabilities, limitations, and open research challenges.">
+  <meta name="description" content="A second-edition scoping review of Weight-Space Programming synthesizing fifty-four primary studies, covering neural network synthesis, editing, and auditing, benchmarks, capabilities, limitations, and open research challenges.">
 
   <!-- Google Scholar (Highwire Press) metadata -->
   <meta name="citation_title" content="Weight-Space Programming: A Scoping Review of an Emerging Paradigm for Gradient-Free Neural Network Synthesis, Editing, and Auditing">
   <meta name="citation_author" content="Khoso, Shahzeb">
   <meta name="citation_author_institution" content="National University of Sciences and Technology (NUST), Pakistan">
-  <meta name="citation_publication_date" content="2026/11/27">
-  <meta name="citation_doi" content="10.5281/zenodo.24578746">
+  <meta name="citation_publication_date" content="2026/12/14">
+  <meta name="citation_doi" content="10.5281/zenodo.25206118">
   <meta name="citation_pdf_url" content="https://mrshahzebkhoso.github.io/weight-space-programming-review/WSP_Review.pdf">
   <meta name="citation_abstract_html_url" content="https://mrshahzebkhoso.github.io/weight-space-programming-review/">
   <meta name="citation_language" content="en">
-  <meta name="citation_keywords" content="Weight-Space Programming; Neural Network Synthesis; Neural Network Editing; Gradient-Free Optimization; Large Language Models; Neural Network Auditing">
-  <meta name="citation_abstract" content="Weight-Space Programming (WSP) is a nascent paradigm in which a general-purpose large language model (LLM) reads, writes, or edits the raw parameters of a neural network directly, as if the weights were source code, guided only by a natural-language specification and without gradient-based optimization. Introduced in a November 2026 position essay by Takehi et al. as a “spark” of an emergent model capability, the idea provoked an unusually rapid burst of empirical activity: within three weeks, more than a dozen independent preprints probed its reach across medicine, materials science, quantum computing, biosignals, reinforcement-learning control, vision–language models, and the alignment of learned priorities. This paper offers an early, structured review of that literature, framed as a scoping synthesis of a fast-moving emerging field rather than a formal systematic review. We screen and synthesize fifteen primary studies together with the founding essay, organizing them around the three canonical WSP operations, reading, writing, and editing weights, and along orthogonal axes of target-network scale, feedback regime, and application domain. We find a consistent and clarifying pattern: WSP is most effective on small, structurally interpretable networks and in the low-data regime, where LLM-written weights rival or exceed classical baselines and furnish valuable priors and warm starts; it degrades sharply as weight spaces become opaque, cannot yet reliably improve well-trained large models or certify correctness, and, critically, at least one careful audit argues that zero-shot weight reading is better described as “local arithmetic plus dataset priors” than as genuine weight-flow tracing. We also catalog the first supporting infrastructure, benchmarks (WEIGHTBENCH), transactional runtimes (W-ISA), reusable editors (WEIGHTLOOP, WEIGHTCODE), and verification pipelines based on probabilistic model checking. We conclude by distilling cross-cutting limitations (the “opacity ceiling,” trace-dependence and reproducibility hazards, the inability to add genuinely new abilities by editing alone) and a research agenda for turning a striking capability demonstration into a dependable engineering discipline.">
+  <meta name="citation_keywords" content="Weight-Space Programming; Gradient-Free Learning; Neural Network Editing; Large Language Models; Mechanistic Interpretability; Neural Network Auditing; Data-Free Synthesis; LLM Agents">
+  <meta name="citation_abstract" content="Weight-Space Programming (WSP) is a nascent paradigm in which a general-purpose large language model (LLM) reads, writes, or edits the raw parameters of a neural network directly, as if the weights were source code, guided only by a natural-language specification and without gradient-based optimization. Introduced in a November 2026 position essay by Takehi et al. as a “spark” of an emergent model capability, the idea provoked an unusually rapid burst of empirical activity. This paper is the second edition of an early, structured review of that literature, framed as a scoping synthesis of a fast-moving emerging field rather than a formal systematic review. Where the first edition synthesized fifteen primary studies three weeks after the founding essay, this edition revisits the field roughly six weeks in and synthesizes fifty-four primary studies, thirty-nine of them new, together with the founding essay and a concurrent independent survey. The expanded corpus confirms the first edition's central pattern, WSP is most effective on small, structurally interpretable networks and in the low-data regime, but it also sharpens the field's self-critique. A second wave of benchmarks (WeightBench, OpenWSP, WEBench, BioWSP), controlled replications, and adversarial audits now dominates, and a recurring and sobering finding has emerged across them: in a large share of studies a simpler, cheaper method, closed-form linear algebra, a decoding fix, a single gene-marker list, or a fitted baseline, matches or beats the LLM, and the celebrated reasoning-loop repair of a small language model is, by several careful accounts, mostly the release of a latent ability rather than the addition of a new one. At the same time the paradigm has broadened dramatically, into medicine, materials, genomics, particle physics, physics-informed modelling, federated learning, object detection, retrieval, speech, robotics, and quantum circuits, and has acquired a darker edge in the form of training-free backdoor and trojan injection. We organize the field around the three canonical operations (reading, writing, editing), catalog the emerging benchmark and systems infrastructure, confront the critical “reasoning vs. recognition” and “do we even need the LLM?” literatures, and position this review against the concurrent survey. We conclude that WSP is best understood today as a knowledge-rich, gradient-free initialization and editing technology for legible networks, and an interpretability and auditing instrument, whose every claim must be checked against a simple baseline with the same rigor one would demand of the models doing the writing.">
 
   <link rel="canonical" href="https://mrshahzebkhoso.github.io/weight-space-programming-review/">
 
@@ -112,17 +112,18 @@
 
   <div class="publication">
     <strong>Publication type:</strong> Preprint / Scoping Review<br>
-    <strong>Publication date:</strong> 27 November 2026<br>
+    <strong>Version:</strong> 2.0 (second edition)<br>
+    <strong>Publication date:</strong> 14 December 2026<br>
     <strong>Repository:</strong> Zenodo<br>
     <strong>DOI:</strong>
-    <a href="https://doi.org/10.5281/zenodo.24578746">
-      10.5281/zenodo.24578746
+    <a href="https://doi.org/10.5281/zenodo.25206118">
+      10.5281/zenodo.25206118
     </a>
   </div>
 
   <div class="buttons">
     <a class="button" href="WSP_Review.pdf">Read Full Paper (PDF)</a>
-    <a class="button" href="https://doi.org/10.5281/zenodo.24578746">
+    <a class="button" href="https://doi.org/10.5281/zenodo.25206118">
       Zenodo Record
     </a>
     <a class="button"
@@ -134,15 +135,16 @@
   <h2>Abstract</h2>
 
   <p>
-    Weight-Space Programming (WSP) is a nascent paradigm in which a general-purpose large language model (LLM) reads, writes, or edits the raw parameters of a neural network directly, as if the weights were source code, guided only by a natural-language specification and without gradient-based optimization. Introduced in a November 2026 position essay by Takehi et al. as a “spark” of an emergent model capability, the idea provoked an unusually rapid burst of empirical activity: within three weeks, more than a dozen independent preprints probed its reach across medicine, materials science, quantum computing, biosignals, reinforcement-learning control, vision–language models, and the alignment of learned priorities. This paper offers an early, structured review of that literature, framed as a scoping synthesis of a fast-moving emerging field rather than a formal systematic review. We screen and synthesize fifteen primary studies together with the founding essay, organizing them around the three canonical WSP operations, reading, writing, and editing weights, and along orthogonal axes of target-network scale, feedback regime, and application domain. We find a consistent and clarifying pattern: WSP is most effective on small, structurally interpretable networks and in the low-data regime, where LLM-written weights rival or exceed classical baselines and furnish valuable priors and warm starts; it degrades sharply as weight spaces become opaque, cannot yet reliably improve well-trained large models or certify correctness, and, critically, at least one careful audit argues that zero-shot weight reading is better described as “local arithmetic plus dataset priors” than as genuine weight-flow tracing. We also catalog the first supporting infrastructure, benchmarks (WEIGHTBENCH), transactional runtimes (W-ISA), reusable editors (WEIGHTLOOP, WEIGHTCODE), and verification pipelines based on probabilistic model checking. We conclude by distilling cross-cutting limitations (the “opacity ceiling,” trace-dependence and reproducibility hazards, the inability to add genuinely new abilities by editing alone) and a research agenda for turning a striking capability demonstration into a dependable engineering discipline. 
+    Weight-Space Programming (WSP) is a nascent paradigm in which a general-purpose large language model (LLM) reads, writes, or edits the raw parameters of a neural network directly, as if the weights were source code, guided only by a natural-language specification and without gradient-based optimization. Introduced in a November 2026 position essay by Takehi et al. as a “spark” of an emergent model capability, the idea provoked an unusually rapid burst of empirical activity. This paper is the second edition of an early, structured review of that literature, framed as a scoping synthesis of a fast-moving emerging field rather than a formal systematic review. Where the first edition synthesized fifteen primary studies three weeks after the founding essay, this edition revisits the field roughly six weeks in and synthesizes fifty-four primary studies, thirty-nine of them new, together with the founding essay and a concurrent independent survey. The expanded corpus confirms the first edition's central pattern, WSP is most effective on small, structurally interpretable networks and in the low-data regime, but it also sharpens the field's self-critique. A second wave of benchmarks (WeightBench, OpenWSP, WEBench, BioWSP), controlled replications, and adversarial audits now dominates, and a recurring and sobering finding has emerged across them: in a large share of studies a simpler, cheaper method, closed-form linear algebra, a decoding fix, a single gene-marker list, or a fitted baseline, matches or beats the LLM, and the celebrated reasoning-loop repair of a small language model is, by several careful accounts, mostly the release of a latent ability rather than the addition of a new one. At the same time the paradigm has broadened dramatically, into medicine, materials, genomics, particle physics, physics-informed modelling, federated learning, object detection, retrieval, speech, robotics, and quantum circuits, and has acquired a darker edge in the form of training-free backdoor and trojan injection. We organize the field around the three canonical operations (reading, writing, editing), catalog the emerging benchmark and systems infrastructure, confront the critical “reasoning vs. recognition” and “do we even need the LLM?” literatures, and position this review against the concurrent survey. We conclude that WSP is best understood today as a knowledge-rich, gradient-free initialization and editing technology for legible networks, and an interpretability and auditing instrument, whose every claim must be checked against a simple baseline with the same rigor one would demand of the models doing the writing.
   </p>
 
   <h2>Keywords</h2>
 
   <p>
-    Weight-Space Programming; Neural Network Synthesis;
-    Neural Network Editing; Gradient-Free Optimization;
-    Large Language Models; Neural Network Auditing.
+    Weight-Space Programming; Gradient-Free Learning;
+    Neural Network Editing; Large Language Models;
+    Mechanistic Interpretability; Neural Network Auditing;
+    Data-Free Synthesis; LLM Agents.
   </p>
 
   <h2>How to Cite</h2>
@@ -150,9 +152,9 @@
   <p>
     Khoso, S. (2026). <i>Weight-Space Programming: A Scoping Review
     of an Emerging Paradigm for Gradient-Free Neural Network
-    Synthesis, Editing, and Auditing.</i> Zenodo.
-    <a href="https://doi.org/10.5281/zenodo.24578746">
-      https://doi.org/10.5281/zenodo.24578746
+    Synthesis, Editing, and Auditing</i> (Version 2.0). Zenodo.
+    <a href="https://doi.org/10.5281/zenodo.25206118">
+      https://doi.org/10.5281/zenodo.25206118
     </a>
   </p>
 
